@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">Комфортные путешествия</string>
+    <!--
+    This string is used for square devices and overridden by hello_world in
+    values-round/strings.xml for round devices.
+    -->
+    <string name="hello_world">From the Square world,\nHello, %1$s!</string>
+    <string name="reg">Регистрация</string>
+    <string name="vlog">Введите логин</string>
+    <string name="vpass">Введите пароль</string>
+    <string name="voiti">ВОЙТИ</string>
+    <string name="vopr">Куда поедем?</string>
+    <string name="naz">Назад</string>
+    <string name="strana">Страна</string>
+    <string name="gorod">Город</string>
+    <string name="data">Дата</string>
+    <string name="del">X</string>
+    <string name="add_trip">Добавить поездку</string>
+    <string name="my_trips">Мои поездки</string>
+    <string name="save">Сохранить</string>
+</resources>
